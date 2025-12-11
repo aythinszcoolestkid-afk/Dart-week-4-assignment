@@ -44,6 +44,8 @@ void main() async {
   Set<int> numbers = {1, 2, 3};
   numbers.add(3); // Duplicate won't be added
   numbers.add(4);
+  alphabets.add(b);
+  list {name, address, state of origin}
   print("Set of numbers: $numbers");
 
   // Map
@@ -129,3 +131,4 @@ void main() async {
   print("Application terminated. Final entries:");
   entries.forEach((e) => print(e));
 }
+
